@@ -23,6 +23,10 @@ dotnet run --project NordSampleManager
 
 Click **Connect & load**. If `LIBUSB_ERROR_ACCESS` appears in the status bar the udev rule is not installed or the device was not re-plugged.
 
+### Offline mode
+
+If no Nord keyboard is found, the app connects to a simulated Nord Stage 3 loaded from an embedded snapshot. The snapshot comes from the HTML exports in `RE/Export Nordmanager/` and is generated with `python3 RE/scripts/generate_snapshot.py`. Changes made in offline mode stay in memory and are lost when the app closes.
+
 ---
 
 ## Solution structure

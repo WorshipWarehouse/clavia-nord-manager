@@ -96,6 +96,7 @@ public partial class MainWindowViewModel : ObservableObject
         {
             ConnectionState.Disconnected => "Disconnected",
             ConnectionState.Connecting   => "Connecting…",
+            ConnectionState.Connected when deviceService.IsSimulated => "Connected: simulated Nord Stage 3 (offline library)",
             ConnectionState.Connected    => $"Connected: {deviceService.VendorId:x4}:{deviceService.ProductId:x4}  OUT 0x{deviceService.BulkOut:x2}  IN 0x{deviceService.BulkIn:x2}",
             ConnectionState.Failed       => $"Connection failed: {deviceService.LastError}",
             _ => "Unknown",

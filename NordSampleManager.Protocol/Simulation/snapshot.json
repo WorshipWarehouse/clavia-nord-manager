@@ -1,0 +1,6816 @@
+{
+ "pianoCategories": [
+  "Grand",
+  "Upright",
+  "Electric",
+  "Clav",
+  "Digital",
+  "Misc"
+ ],
+ "pianos": [
+  {
+   "bank": 0,
+   "index": 0,
+   "name": "White Grand XL 6.3",
+   "version": "6.30",
+   "size": 213594931
+  },
+  {
+   "bank": 0,
+   "index": 1,
+   "name": "Grand Imperial Bdorf XL 5.3",
+   "version": "5.30",
+   "size": 206569472
+  },
+  {
+   "bank": 0,
+   "index": 2,
+   "name": "Grand Lady D   Stw D  Lrg 5.3",
+   "version": "5.30",
+   "size": 82418074
+  },
+  {
+   "bank": 0,
+   "index": 3,
+   "name": "Italian Grand Faz Lrg 5.3",
+   "version": "5.30",
+   "size": 102026445
+  },
+  {
+   "bank": 0,
+   "index": 4,
+   "name": "Velvet Grand Model1 Lrg 5.3",
+   "version": "5.30",
+   "size": 111358771
+  },
+  {
+   "bank": 0,
+   "index": 5,
+   "name": "Silver Grand SK7  Lrg 5.3",
+   "version": "5.30",
+   "size": 105277030
+  },
+  {
+   "bank": 0,
+   "index": 6,
+   "name": "Studio Grand 2 YaC7  Lrg 5.3",
+   "version": "5.30",
+   "size": 72037171
+  },
+  {
+   "bank": 0,
+   "index": 7,
+   "name": "Bright Grand YaS4  Lrg 5.3",
+   "version": "5.30",
+   "size": 90911539
+  },
+  {
+   "bank": 0,
+   "index": 8,
+   "name": "EGrand 3 Mono CP80Amped Sml 5.3",
+   "version": "5.30",
+   "size": 32925286
+  },
+  {
+   "bank": 1,
+   "index": 0,
+   "name": "Bambino Upright Baldwin XL 5.4",
+   "version": "5.40",
+   "size": 130967142
+  },
+  {
+   "bank": 1,
+   "index": 2,
+   "name": "Grand Upright YaU3 Lrg 5.4",
+   "version": "5.40",
+   "size": 89758106
+  },
+  {
+   "bank": 1,
+   "index": 3,
+   "name": "HonkyTonkUpright      Lrg 5.3",
+   "version": "5.30",
+   "size": 58091110
+  },
+  {
+   "bank": 1,
+   "index": 4,
+   "name": "Mellow Upright Bdrf C130 Lrg 5.4",
+   "version": "5.40",
+   "size": 103075021
+  },
+  {
+   "bank": 1,
+   "index": 5,
+   "name": "Queen Upright Bdorf Lrg 5.3",
+   "version": "5.30",
+   "size": 69415731
+  },
+  {
+   "bank": 1,
+   "index": 6,
+   "name": "Rain Piano SvPnoFab Lrg 5.3",
+   "version": "5.30",
+   "size": 49492787
+  },
+  {
+   "bank": 1,
+   "index": 7,
+   "name": "Romantic Upright Schimmel Lrg5.3",
+   "version": "5.30",
+   "size": 63019418
+  },
+  {
+   "bank": 1,
+   "index": 8,
+   "name": "BlueSwede Ostl&Alm Lrg 5.3",
+   "version": "5.30",
+   "size": 72351744
+  },
+  {
+   "bank": 1,
+   "index": 9,
+   "name": "Saloon Upright Baumgardt Lrg 5.3",
+   "version": "5.30",
+   "size": 64067994
+  },
+  {
+   "bank": 2,
+   "index": 0,
+   "name": "EP1 Deep Timbre Lrg 6.0",
+   "version": "6.00",
+   "size": 12582912
+  },
+  {
+   "bank": 2,
+   "index": 1,
+   "name": "EP2 Ideal Timbre Lrg 6.0",
+   "version": "6.00",
+   "size": 11010048
+  },
+  {
+   "bank": 2,
+   "index": 2,
+   "name": "EP3 Shallow Close Lrg 6.0",
+   "version": "6.00",
+   "size": 11114906
+  },
+  {
+   "bank": 2,
+   "index": 3,
+   "name": "EP4 Mk5 80s Lrg 6.0",
+   "version": "6.00",
+   "size": 12582912
+  },
+  {
+   "bank": 2,
+   "index": 4,
+   "name": "EP5 BrightTines XL 6.0",
+   "version": "6.00",
+   "size": 24746394
+  },
+  {
+   "bank": 2,
+   "index": 5,
+   "name": "EP6 Sparkletop XL 6.0",
+   "version": "6.00",
+   "size": 20552090
+  },
+  {
+   "bank": 2,
+   "index": 6,
+   "name": "EP7 Amped Tines Med 6.0",
+   "version": "6.00",
+   "size": 18559795
+  },
+  {
+   "bank": 2,
+   "index": 7,
+   "name": "EP8 Nefertiti XL 6.0",
+   "version": "6.00",
+   "size": 30303846
+  },
+  {
+   "bank": 2,
+   "index": 8,
+   "name": "Wurlitzer 1 200A 5.3",
+   "version": "5.30",
+   "size": 6186598
+  },
+  {
+   "bank": 2,
+   "index": 9,
+   "name": "Wurlitzer 2 Amped XL 5.3",
+   "version": "5.30",
+   "size": 25270682
+  },
+  {
+   "bank": 3,
+   "index": 0,
+   "name": "Clavinet D6 6.1",
+   "version": "6.10",
+   "size": 5976883
+  },
+  {
+   "bank": 3,
+   "index": 1,
+   "name": "Ital Harpsich 1B Long Stri 5.0",
+   "version": "5.00",
+   "size": 10171187
+  },
+  {
+   "bank": 3,
+   "index": 2,
+   "name": "Ital Harpsich 1D Lute 5.0",
+   "version": "5.00",
+   "size": 8283750
+  },
+  {
+   "bank": 3,
+   "index": 3,
+   "name": "French Harpsi 1D Lo8 Lo4 5.0",
+   "version": "5.00",
+   "size": 15518925
+  },
+  {
+   "bank": 4,
+   "index": 0,
+   "name": "DX7 FullTines  Lrg 5.4",
+   "version": "5.40",
+   "size": 11744051
+  },
+  {
+   "bank": 4,
+   "index": 1,
+   "name": "DigiGrand 1  Sml 5.2",
+   "version": "5.20",
+   "size": 10590618
+  },
+  {
+   "bank": 4,
+   "index": 2,
+   "name": "DigiGrand 2  Sml 5.2",
+   "version": "5.20",
+   "size": 10066330
+  },
+  {
+   "bank": 5,
+   "index": 0,
+   "name": "Ballad EP1  Sml 5.2",
+   "version": "5.20",
+   "size": 26004685
+  },
+  {
+   "bank": 5,
+   "index": 1,
+   "name": "Ballad EP2  Sml 5.2",
+   "version": "5.20",
+   "size": 18140365
+  },
+  {
+   "bank": 5,
+   "index": 2,
+   "name": "Silver EP  Sml 5.2",
+   "version": "5.20",
+   "size": 24222106
+  },
+  {
+   "bank": 5,
+   "index": 3,
+   "name": "Hybrid EP  Sml 5.2",
+   "version": "5.20",
+   "size": 9437184
+  }
+ ],
+ "programs": [
+  {
+   "bank": 0,
+   "index": 0,
+   "name": "Royal Grand 3D",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 1,
+   "name": "Hybrid Super MW",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "Ballad EP2  Sml 5.2"
+  },
+  {
+   "bank": 0,
+   "index": 2,
+   "name": "B3 Jazzy Joey",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 3,
+   "name": "Spires MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 4,
+   "name": "Smooth Zones MW",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 5,
+   "name": "Velvet Grand",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Velvet Grand Model1 Lrg 5.3"
+  },
+  {
+   "bank": 0,
+   "index": 6,
+   "name": "Nefertiti Mk I",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP8 Nefertiti XL 6.0"
+  },
+  {
+   "bank": 0,
+   "index": 7,
+   "name": "B3 Full",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 8,
+   "name": "Mello Vlns Flute",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "Bambino Upright Baldwin XL 5.4"
+  },
+  {
+   "bank": 0,
+   "index": 9,
+   "name": "Hab Zone MW",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "Wurlitzer 2 Amped XL 5.3"
+  },
+  {
+   "bank": 0,
+   "index": 10,
+   "name": "Grand Imperial",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Grand Imperial Bdorf XL 5.3"
+  },
+  {
+   "bank": 0,
+   "index": 11,
+   "name": "Bambino Upright",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Bambino Upright Baldwin XL 5.4"
+  },
+  {
+   "bank": 0,
+   "index": 12,
+   "name": "B3 Praise MW",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 13,
+   "name": "Dynamic Strings",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 14,
+   "name": "Hi Resolution MW",
+   "categoryCode": 5,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 15,
+   "name": "Dramatic Romance",
+   "categoryCode": 4,
+   "version": "3.04",
+   "pianoA": "Italian Grand Faz Lrg 5.3"
+  },
+  {
+   "bank": 0,
+   "index": 16,
+   "name": "Wurlitzer 2",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "Wurlitzer 2 Amped XL 5.3"
+  },
+  {
+   "bank": 0,
+   "index": 17,
+   "name": "B3 Saw Wheel",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 18,
+   "name": "Brass Dynamics",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "EP8 Nefertiti XL 6.0"
+  },
+  {
+   "bank": 0,
+   "index": 19,
+   "name": "Airy Saws MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 20,
+   "name": "Royal Pad MW",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 21,
+   "name": "Slick Mk II MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP3 Shallow Close Lrg 6.0"
+  },
+  {
+   "bank": 0,
+   "index": 22,
+   "name": "Pipes MW",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 0,
+   "index": 23,
+   "name": "Mello Guit Vibes",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "Studio Grand 2 YaC7  Lrg 5.3"
+  },
+  {
+   "bank": 0,
+   "index": 24,
+   "name": "Warm Winds",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 1,
+   "index": 0,
+   "name": "Italian Grand MW",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Italian Grand Faz Lrg 5.3"
+  },
+  {
+   "bank": 1,
+   "index": 1,
+   "name": "Rotor Mk I",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP7 Amped Tines Med 6.0"
+  },
+  {
+   "bank": 1,
+   "index": 2,
+   "name": "16 8 2 Farfisa",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 1,
+   "index": 3,
+   "name": "Danceflr Peak MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 1,
+   "index": 4,
+   "name": "Filter Clav AT",
+   "categoryCode": 27,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 1,
+   "index": 5,
+   "name": "Glowing Pianopad",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Italian Grand Faz Lrg 5.3"
+  },
+  {
+   "bank": 1,
+   "index": 6,
+   "name": "Grand Upright",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 1,
+   "index": 7,
+   "name": "96 Tears Vox",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 1,
+   "index": 8,
+   "name": "They Saw Us Arp",
+   "categoryCode": 30,
+   "version": "3.04",
+   "pianoA": "DigiGrand 2  Sml 5.2"
+  },
+  {
+   "bank": 1,
+   "index": 9,
+   "name": "Synth Brass MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "DigiGrand 2  Sml 5.2"
+  },
+  {
+   "bank": 1,
+   "index": 10,
+   "name": "Grand Lady D",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Grand Lady D   Stw D  Lrg 5.3"
+  },
+  {
+   "bank": 1,
+   "index": 11,
+   "name": "Blue Rose",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP4 Mk5 80s Lrg 6.0"
+  },
+  {
+   "bank": 1,
+   "index": 12,
+   "name": "B3 Cocktail",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 1,
+   "index": 13,
+   "name": "Southern Cross",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "EP2 Ideal Timbre Lrg 6.0"
+  },
+  {
+   "bank": 1,
+   "index": 14,
+   "name": "Hybrid Orch MW",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "DigiGrand 2  Sml 5.2"
+  },
+  {
+   "bank": 1,
+   "index": 15,
+   "name": "Instant Calypso",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 1,
+   "index": 16,
+   "name": "Innocence",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Bambino Upright Baldwin XL 5.4"
+  },
+  {
+   "bank": 1,
+   "index": 17,
+   "name": "Blues Project",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 1,
+   "index": 18,
+   "name": "Balladeer",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "Ballad EP1  Sml 5.2"
+  },
+  {
+   "bank": 1,
+   "index": 19,
+   "name": "Small Ensemble",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "Ital Harpsich 1B Long Stri 5.0"
+  },
+  {
+   "bank": 1,
+   "index": 20,
+   "name": "Dlx Stage Keys",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 1,
+   "index": 21,
+   "name": "Tight Tines MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP5 BrightTines XL 6.0"
+  },
+  {
+   "bank": 1,
+   "index": 22,
+   "name": "B3 Bullfighter",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 1,
+   "index": 23,
+   "name": "Victorini Split",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "EP3 Shallow Close Lrg 6.0"
+  },
+  {
+   "bank": 1,
+   "index": 24,
+   "name": "Nordic Overland",
+   "categoryCode": 4,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 2,
+   "index": 0,
+   "name": "CP80 Soft Pad",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 1,
+   "name": "All Those Days",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 2,
+   "index": 2,
+   "name": "Pure Pipes",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 2,
+   "index": 3,
+   "name": "UniSaw Layer MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 2,
+   "index": 4,
+   "name": "Pizzicato Mix MW",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 2,
+   "index": 5,
+   "name": "El Dorado",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Bright Grand YaS4  Lrg 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 6,
+   "name": "Amped Wurlie",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "Wurlitzer 1 200A 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 7,
+   "name": "B3 Indigo",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "HonkyTonkUpright      Lrg 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 8,
+   "name": "Nice Bones",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "BlueSwede Ostl&Alm Lrg 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 9,
+   "name": "Static EP Wheel",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "EP2 Ideal Timbre Lrg 6.0"
+  },
+  {
+   "bank": 2,
+   "index": 10,
+   "name": "Bright EQ Panels",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Bright Grand YaS4  Lrg 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 11,
+   "name": "Blue Chamber MW",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "BlueSwede Ostl&Alm Lrg 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 12,
+   "name": "Event Horizon MW",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 2,
+   "index": 13,
+   "name": "Gentle Sync Splt",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "EP4 Mk5 80s Lrg 6.0"
+  },
+  {
+   "bank": 2,
+   "index": 14,
+   "name": "Soul Horns MW",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "Wurlitzer 2 Amped XL 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 15,
+   "name": "Velvet Silver",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Velvet Grand Model1 Lrg 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 16,
+   "name": "Secret People MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 2,
+   "index": 17,
+   "name": "Mk II Bass Flute",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP3 Shallow Close Lrg 6.0"
+  },
+  {
+   "bank": 2,
+   "index": 18,
+   "name": "Digital Glue",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "DigiGrand 2  Sml 5.2"
+  },
+  {
+   "bank": 2,
+   "index": 19,
+   "name": "Lush PWM Pad MW",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 2,
+   "index": 20,
+   "name": "Silver Grand",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Silver Grand SK7  Lrg 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 21,
+   "name": "Bittersweet MW",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Romantic Upright Schimmel Lrg5.3"
+  },
+  {
+   "bank": 2,
+   "index": 22,
+   "name": "Clav B3 Rotary",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 2,
+   "index": 23,
+   "name": "Chamberlin Orch",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 2,
+   "index": 24,
+   "name": "Lost Temple MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "Hybrid EP  Sml 5.2"
+  },
+  {
+   "bank": 3,
+   "index": 0,
+   "name": "Grand DX Wheel",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Grand Imperial Bdorf XL 5.3"
+  },
+  {
+   "bank": 3,
+   "index": 1,
+   "name": "Goblins AT",
+   "categoryCode": 28,
+   "version": "3.04",
+   "pianoA": "French Harpsi 1D Lo8 Lo4 5.0"
+  },
+  {
+   "bank": 3,
+   "index": 2,
+   "name": "B3 Smeary Bro",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 3,
+   "name": "Formant SuperArp",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 4,
+   "name": "Factory Rituals",
+   "categoryCode": 5,
+   "version": "3.04",
+   "pianoA": "Velvet Grand Model1 Lrg 5.3"
+  },
+  {
+   "bank": 3,
+   "index": 5,
+   "name": "Vinyl Prog Pnls",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Grand Lady D   Stw D  Lrg 5.3"
+  },
+  {
+   "bank": 3,
+   "index": 6,
+   "name": "EP Detune Layer",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 3,
+   "index": 7,
+   "name": "B3 Booker",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 8,
+   "name": "Orch Grand Vln",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "Grand Imperial Bdorf XL 5.3"
+  },
+  {
+   "bank": 3,
+   "index": 9,
+   "name": "Fun Split",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "DigiGrand 2  Sml 5.2"
+  },
+  {
+   "bank": 3,
+   "index": 10,
+   "name": "Imperial Bell MW",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Grand Imperial Bdorf XL 5.3"
+  },
+  {
+   "bank": 3,
+   "index": 11,
+   "name": "Digital Age MW",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "DX7 FullTines  Lrg 5.4"
+  },
+  {
+   "bank": 3,
+   "index": 12,
+   "name": "Neue Kirche",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 13,
+   "name": "Gothenburg Funk",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "Silver Grand SK7  Lrg 5.3"
+  },
+  {
+   "bank": 3,
+   "index": 14,
+   "name": "Dirty EP Horns",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 3,
+   "index": 15,
+   "name": "Heartache CP80",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 3,
+   "index": 16,
+   "name": "Piano Thumbs",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 3,
+   "index": 17,
+   "name": "B3 Gospel Split",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 18,
+   "name": "Analog Honesty",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 19,
+   "name": "Air Organ Wheel",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 20,
+   "name": "Royal DynStrings",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 21,
+   "name": "Clavinet DA",
+   "categoryCode": 27,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 3,
+   "index": 22,
+   "name": "Duo And Rotary",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 23,
+   "name": "Furious AT Lead",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 3,
+   "index": 24,
+   "name": "Celli Violins",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 4,
+   "index": 0,
+   "name": "Velvet EP Wheel",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Velvet Grand Model1 Lrg 5.3"
+  },
+  {
+   "bank": 4,
+   "index": 1,
+   "name": "Slapped Clav",
+   "categoryCode": 27,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 4,
+   "index": 2,
+   "name": "Electrified MW",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "Ballad EP2  Sml 5.2"
+  },
+  {
+   "bank": 4,
+   "index": 3,
+   "name": "Chamber Sonata",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "Italian Grand Faz Lrg 5.3"
+  },
+  {
+   "bank": 4,
+   "index": 4,
+   "name": "Big Filter Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 4,
+   "index": 5,
+   "name": "Super Grand",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Italian Grand Faz Lrg 5.3"
+  },
+  {
+   "bank": 4,
+   "index": 6,
+   "name": "Chick Trick",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP8 Nefertiti XL 6.0"
+  },
+  {
+   "bank": 4,
+   "index": 7,
+   "name": "B3 Easy Split",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 4,
+   "index": 8,
+   "name": "Hera PWM MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "DigiGrand 1  Sml 5.2"
+  },
+  {
+   "bank": 4,
+   "index": 9,
+   "name": "Feedbk Split AT",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 4,
+   "index": 10,
+   "name": "Quicksilver MW",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Silver Grand SK7  Lrg 5.3"
+  },
+  {
+   "bank": 4,
+   "index": 11,
+   "name": "Mellow AT",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 4,
+   "index": 12,
+   "name": "Piano Layers MW",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "Silver EP  Sml 5.2"
+  },
+  {
+   "bank": 4,
+   "index": 13,
+   "name": "Flanged EP Split",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP5 BrightTines XL 6.0"
+  },
+  {
+   "bank": 4,
+   "index": 14,
+   "name": "Nylon Santoor AT",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 4,
+   "index": 15,
+   "name": "Jazz Tapes",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Romantic Upright Schimmel Lrg5.3"
+  },
+  {
+   "bank": 4,
+   "index": 16,
+   "name": "Romantic Upright",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Romantic Upright Schimmel Lrg5.3"
+  },
+  {
+   "bank": 4,
+   "index": 17,
+   "name": "B3 Bad Friends",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 4,
+   "index": 18,
+   "name": "Nautilus MW",
+   "categoryCode": 4,
+   "version": "3.04",
+   "pianoA": "Bambino Upright Baldwin XL 5.4"
+  },
+  {
+   "bank": 4,
+   "index": 19,
+   "name": "Two Pad Split",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 4,
+   "index": 20,
+   "name": "Sneaky Splits",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Italian Grand Faz Lrg 5.3"
+  },
+  {
+   "bank": 4,
+   "index": 21,
+   "name": "CP Mk V Fade MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 4,
+   "index": 22,
+   "name": "B3 Old Style",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 4,
+   "index": 23,
+   "name": "Mass In Any Key",
+   "categoryCode": 28,
+   "version": "3.04",
+   "pianoA": "French Harpsi 1D Lo8 Lo4 5.0"
+  },
+  {
+   "bank": 4,
+   "index": 24,
+   "name": "Mellotron Split",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 0,
+   "name": "LoFi-HiFi Pno MW",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 1,
+   "name": "Mellow Pad",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 5,
+   "index": 2,
+   "name": "Basilicata AB",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 3,
+   "name": "Jingles",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "EP1 Deep Timbre Lrg 6.0"
+  },
+  {
+   "bank": 5,
+   "index": 4,
+   "name": "Setting Out MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "Bright Grand YaS4  Lrg 5.3"
+  },
+  {
+   "bank": 5,
+   "index": 5,
+   "name": "1955 Recording",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 6,
+   "name": "Rain Piano",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Rain Piano SvPnoFab Lrg 5.3"
+  },
+  {
+   "bank": 5,
+   "index": 7,
+   "name": "Pipe Wheel",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 8,
+   "name": "Smooth Lines",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 9,
+   "name": "Electric Finger",
+   "categoryCode": 1,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 10,
+   "name": "Slick Grand",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Silver Grand SK7  Lrg 5.3"
+  },
+  {
+   "bank": 5,
+   "index": 11,
+   "name": "Smoky Rotors",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "Italian Grand Faz Lrg 5.3"
+  },
+  {
+   "bank": 5,
+   "index": 12,
+   "name": "Hybrid Pipes MW",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 13,
+   "name": "In The Woods MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "DigiGrand 2  Sml 5.2"
+  },
+  {
+   "bank": 5,
+   "index": 14,
+   "name": "Clav Synth",
+   "categoryCode": 27,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 5,
+   "index": 15,
+   "name": "Royal Strings",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 16,
+   "name": "Wurlie 2000",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "Wurlitzer 2 Amped XL 5.3"
+  },
+  {
+   "bank": 5,
+   "index": 17,
+   "name": "B3 Soft Split",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 18,
+   "name": "Analog Jam MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 19,
+   "name": "Silk Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 20,
+   "name": "CP AnaStrings",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 5,
+   "index": 21,
+   "name": "Top Of Morning",
+   "categoryCode": 30,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 5,
+   "index": 22,
+   "name": "96 Tears Farfisa",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 23,
+   "name": "Filter Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 5,
+   "index": 24,
+   "name": "Nosferatu 2017",
+   "categoryCode": 5,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 6,
+   "index": 0,
+   "name": "Paradise Pad",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 6,
+   "index": 1,
+   "name": "Shiny Tines",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 6,
+   "index": 2,
+   "name": "Pipe Organs MW",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 6,
+   "index": 3,
+   "name": "Chubby Keys",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "EP5 BrightTines XL 6.0"
+  },
+  {
+   "bank": 6,
+   "index": 4,
+   "name": "Amped Duo",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "EP1 Deep Timbre Lrg 6.0"
+  },
+  {
+   "bank": 6,
+   "index": 5,
+   "name": "Velvet MW Pad",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Velvet Grand Model1 Lrg 5.3"
+  },
+  {
+   "bank": 6,
+   "index": 6,
+   "name": "Amped D6",
+   "categoryCode": 27,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 6,
+   "index": 7,
+   "name": "Soft 3D Organ",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 6,
+   "index": 8,
+   "name": "Party Saw Filter",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 6,
+   "index": 9,
+   "name": "Pad N Lead",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "EP8 Nefertiti XL 6.0"
+  },
+  {
+   "bank": 6,
+   "index": 10,
+   "name": "Bright Layer",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "Bright Grand YaS4  Lrg 5.3"
+  },
+  {
+   "bank": 6,
+   "index": 11,
+   "name": "DX FullTines",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "DX7 FullTines  Lrg 5.4"
+  },
+  {
+   "bank": 6,
+   "index": 12,
+   "name": "DC5 Vox",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "Wurlitzer 1 200A 5.3"
+  },
+  {
+   "bank": 6,
+   "index": 13,
+   "name": "Mello Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 6,
+   "index": 14,
+   "name": "Bass Guitar Splt",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "EP4 Mk5 80s Lrg 6.0"
+  },
+  {
+   "bank": 6,
+   "index": 15,
+   "name": "CP Grand MW",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 6,
+   "index": 16,
+   "name": "Detuned Pnos",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Bambino Upright Baldwin XL 5.4"
+  },
+  {
+   "bank": 6,
+   "index": 17,
+   "name": "Steam Wheel",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "EP5 BrightTines XL 6.0"
+  },
+  {
+   "bank": 6,
+   "index": 18,
+   "name": "Special Clav",
+   "categoryCode": 27,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 6,
+   "index": 19,
+   "name": "Split Machines",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 6,
+   "index": 20,
+   "name": "Crunchy Grand",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Velvet Grand Model1 Lrg 5.3"
+  },
+  {
+   "bank": 6,
+   "index": 21,
+   "name": "Layer Piano",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "Silver EP  Sml 5.2"
+  },
+  {
+   "bank": 6,
+   "index": 22,
+   "name": "Fast Samba",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 6,
+   "index": 23,
+   "name": "Buildup Pianohit",
+   "categoryCode": 5,
+   "version": "3.04",
+   "pianoA": "Silver Grand SK7  Lrg 5.3"
+  },
+  {
+   "bank": 6,
+   "index": 24,
+   "name": "Hip Setup Split",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 0,
+   "name": "Str Piano Flute",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 7,
+   "index": 1,
+   "name": "Mad Bass Split",
+   "categoryCode": 1,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 2,
+   "name": "Velocity Park",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "EP2 Ideal Timbre Lrg 6.0"
+  },
+  {
+   "bank": 7,
+   "index": 3,
+   "name": "Reverse Lead",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 4,
+   "name": "Bell Pond",
+   "categoryCode": 4,
+   "version": "3.04",
+   "pianoA": "EP1 Deep Timbre Lrg 6.0"
+  },
+  {
+   "bank": 7,
+   "index": 5,
+   "name": "DryWet Grands AT",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 6,
+   "name": "Smooth Wave MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP8 Nefertiti XL 6.0"
+  },
+  {
+   "bank": 7,
+   "index": 7,
+   "name": "Dynamic Drawbars",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 8,
+   "name": "Attic M Ensemble",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "EP8 Nefertiti XL 6.0"
+  },
+  {
+   "bank": 7,
+   "index": 9,
+   "name": "For 1 Musician",
+   "categoryCode": 5,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 10,
+   "name": "D Wheel Pad",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 11,
+   "name": "Tines Harmoni MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP5 BrightTines XL 6.0"
+  },
+  {
+   "bank": 7,
+   "index": 12,
+   "name": "Saw Pipes",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 13,
+   "name": "Pad Tape",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 14,
+   "name": "Harp Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 15,
+   "name": "Velvet Soft MW",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Velvet Grand Model1 Lrg 5.3"
+  },
+  {
+   "bank": 7,
+   "index": 16,
+   "name": "Blue Mk II",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP3 Shallow Close Lrg 6.0"
+  },
+  {
+   "bank": 7,
+   "index": 17,
+   "name": "Pale B3 Trumpet",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "EP7 Amped Tines Med 6.0"
+  },
+  {
+   "bank": 7,
+   "index": 18,
+   "name": "Rabbit Hole AT",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 19,
+   "name": "HybridStrings MW",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 7,
+   "index": 20,
+   "name": "Fictious Dance",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "HonkyTonkUpright      Lrg 5.3"
+  },
+  {
+   "bank": 7,
+   "index": 21,
+   "name": "Twin Players",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "EP3 Shallow Close Lrg 6.0"
+  },
+  {
+   "bank": 7,
+   "index": 22,
+   "name": "Birch Church",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 23,
+   "name": "Modest Keys",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 7,
+   "index": 24,
+   "name": "Sweeping Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 8,
+   "index": 0,
+   "name": "Grand Meat",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Silver Grand SK7  Lrg 5.3"
+  },
+  {
+   "bank": 8,
+   "index": 1,
+   "name": "Cranking Keys MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 8,
+   "index": 2,
+   "name": "B3 Jazz",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 8,
+   "index": 3,
+   "name": "Tomita Str MW",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 8,
+   "index": 4,
+   "name": "Bass Pad Split",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "Bambino Upright Baldwin XL 5.4"
+  },
+  {
+   "bank": 8,
+   "index": 5,
+   "name": "Royal Tines MW",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 8,
+   "index": 6,
+   "name": "Funkatronix",
+   "categoryCode": 27,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 8,
+   "index": 7,
+   "name": "Sparkle Top MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 8,
+   "index": 8,
+   "name": "Blockbuster",
+   "categoryCode": 5,
+   "version": "3.04",
+   "pianoA": "Silver Grand SK7  Lrg 5.3"
+  },
+  {
+   "bank": 8,
+   "index": 9,
+   "name": "Mini Lead",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 8,
+   "index": 10,
+   "name": "Stage Keys",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Silver Grand SK7  Lrg 5.3"
+  },
+  {
+   "bank": 8,
+   "index": 11,
+   "name": "Mellow Delay",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 8,
+   "index": 12,
+   "name": "Early 80s Panels",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "DX7 FullTines  Lrg 5.4"
+  },
+  {
+   "bank": 8,
+   "index": 13,
+   "name": "Screamer",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 8,
+   "index": 14,
+   "name": "Composers Seat",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "Grand Imperial Bdorf XL 5.3"
+  },
+  {
+   "bank": 8,
+   "index": 15,
+   "name": "Grand EP HardPan",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 8,
+   "index": 16,
+   "name": "Piano Cake MW",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 8,
+   "index": 17,
+   "name": "Mk V Tremolo AT",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP4 Mk5 80s Lrg 6.0"
+  },
+  {
+   "bank": 8,
+   "index": 18,
+   "name": "Uncompromise",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 8,
+   "index": 19,
+   "name": "Bright Star Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 8,
+   "index": 20,
+   "name": "Fast Metal Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "DX7 FullTines  Lrg 5.4"
+  },
+  {
+   "bank": 8,
+   "index": 21,
+   "name": "Daydreaming",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 8,
+   "index": 22,
+   "name": "Smooth Tune",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "DigiGrand 2  Sml 5.2"
+  },
+  {
+   "bank": 8,
+   "index": 23,
+   "name": "PWM 2 Real MW",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "EP2 Ideal Timbre Lrg 6.0"
+  },
+  {
+   "bank": 8,
+   "index": 24,
+   "name": "Pianos Bowed M",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Studio Grand 2 YaC7  Lrg 5.3"
+  },
+  {
+   "bank": 9,
+   "index": 0,
+   "name": "Flute-Piano Solo",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 9,
+   "index": 1,
+   "name": "Prepared Upright",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 9,
+   "index": 2,
+   "name": "Bright Tines MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP5 BrightTines XL 6.0"
+  },
+  {
+   "bank": 9,
+   "index": 3,
+   "name": "Space Lament",
+   "categoryCode": 5,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 9,
+   "index": 4,
+   "name": "Complex Pad MW",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 9,
+   "index": 5,
+   "name": "Fortified EP",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 9,
+   "index": 6,
+   "name": "Wurly Delay MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "Wurlitzer 1 200A 5.3"
+  },
+  {
+   "bank": 9,
+   "index": 7,
+   "name": "B3 Smeary Jazz",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 9,
+   "index": 8,
+   "name": "Funeral March",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "Bambino Upright Baldwin XL 5.4"
+  },
+  {
+   "bank": 9,
+   "index": 9,
+   "name": "Hard Stereo Synt",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 9,
+   "index": 10,
+   "name": "Sunset Keys Ab",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 9,
+   "index": 11,
+   "name": "Bass Keys Split",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 9,
+   "index": 12,
+   "name": "Noise EP",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 9,
+   "index": 13,
+   "name": "Quick Smash Hits",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "DX7 FullTines  Lrg 5.4"
+  },
+  {
+   "bank": 9,
+   "index": 14,
+   "name": "Super Octave MW",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 9,
+   "index": 15,
+   "name": "Late 80s Summer",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "DigiGrand 1  Sml 5.2"
+  },
+  {
+   "bank": 9,
+   "index": 16,
+   "name": "EP Squares MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP4 Mk5 80s Lrg 6.0"
+  },
+  {
+   "bank": 9,
+   "index": 17,
+   "name": "Horns And Sax",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "Queen Upright Bdorf Lrg 5.3"
+  },
+  {
+   "bank": 9,
+   "index": 18,
+   "name": "Soft Strings MW",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 9,
+   "index": 19,
+   "name": "Pick and Strings",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "Ital Harpsich 1D Lute 5.0"
+  },
+  {
+   "bank": 9,
+   "index": 20,
+   "name": "Wooden Love",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "Wurlitzer 2 Amped XL 5.3"
+  },
+  {
+   "bank": 9,
+   "index": 21,
+   "name": "Hybrid Tines",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "DigiGrand 2  Sml 5.2"
+  },
+  {
+   "bank": 9,
+   "index": 22,
+   "name": "Slick Groove",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP6 Sparkletop XL 6.0"
+  },
+  {
+   "bank": 9,
+   "index": 23,
+   "name": "200 Pounds",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 9,
+   "index": 24,
+   "name": "Super Brass",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 10,
+   "index": 0,
+   "name": "Swedish Jazz",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Velvet Grand Model1 Lrg 5.3"
+  },
+  {
+   "bank": 10,
+   "index": 1,
+   "name": "Nefertiti Pad",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP8 Nefertiti XL 6.0"
+  },
+  {
+   "bank": 10,
+   "index": 2,
+   "name": "B3 Samba Summer",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 10,
+   "index": 3,
+   "name": "Winn n Wood",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 10,
+   "index": 4,
+   "name": "Pocket Groove",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP1 Deep Timbre Lrg 6.0"
+  },
+  {
+   "bank": 10,
+   "index": 5,
+   "name": "Power Piano",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 10,
+   "index": 6,
+   "name": "Orch Winds Split",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "Grand Lady D   Stw D  Lrg 5.3"
+  },
+  {
+   "bank": 10,
+   "index": 7,
+   "name": "Evolution Keys",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "DigiGrand 1  Sml 5.2"
+  },
+  {
+   "bank": 10,
+   "index": 8,
+   "name": "Reckless Lead",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 10,
+   "index": 9,
+   "name": "Beet It",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "EP5 BrightTines XL 6.0"
+  },
+  {
+   "bank": 10,
+   "index": 10,
+   "name": "Sacred Tines",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "EP5 BrightTines XL 6.0"
+  },
+  {
+   "bank": 10,
+   "index": 11,
+   "name": "Piano Memories",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 10,
+   "index": 12,
+   "name": "Rich Stage",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "EP5 BrightTines XL 6.0"
+  },
+  {
+   "bank": 10,
+   "index": 13,
+   "name": "5th Wheel Split",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 10,
+   "index": 14,
+   "name": "Synth Brass Stab",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 10,
+   "index": 15,
+   "name": "Blue Swede",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "BlueSwede Ostl&Alm Lrg 5.3"
+  },
+  {
+   "bank": 10,
+   "index": 16,
+   "name": "Hard Stereo DX",
+   "categoryCode": 24,
+   "version": "3.04",
+   "pianoA": "DX7 FullTines  Lrg 5.4"
+  },
+  {
+   "bank": 10,
+   "index": 17,
+   "name": "Cosmo EP MW",
+   "categoryCode": 4,
+   "version": "3.04",
+   "pianoA": "EP3 Shallow Close Lrg 6.0"
+  },
+  {
+   "bank": 10,
+   "index": 18,
+   "name": "Submerging Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 10,
+   "index": 19,
+   "name": "String Player",
+   "categoryCode": 30,
+   "version": "3.04",
+   "pianoA": "Italian Grand Faz Lrg 5.3"
+  },
+  {
+   "bank": 10,
+   "index": 20,
+   "name": "Weird Saloon",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Bambino Upright Baldwin XL 5.4"
+  },
+  {
+   "bank": 10,
+   "index": 21,
+   "name": "The Clockmaker",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "HonkyTonkUpright      Lrg 5.3"
+  },
+  {
+   "bank": 10,
+   "index": 22,
+   "name": "Morph Organ",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 10,
+   "index": 23,
+   "name": "Supersoft Vocals",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 10,
+   "index": 24,
+   "name": "Oxygen Chords",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 11,
+   "index": 0,
+   "name": "Grand Pad MW",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "Bright Grand YaS4  Lrg 5.3"
+  },
+  {
+   "bank": 11,
+   "index": 1,
+   "name": "Synth Orch MW",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "EGrand 3 Mono CP80Amped Sml 5.3"
+  },
+  {
+   "bank": 11,
+   "index": 2,
+   "name": "Harpsiflute",
+   "categoryCode": 28,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 11,
+   "index": 3,
+   "name": "Triangle AT Vibe",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 11,
+   "index": 4,
+   "name": "Cimbalom Dream",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "DigiGrand 2  Sml 5.2"
+  },
+  {
+   "bank": 11,
+   "index": 5,
+   "name": "Studio Grand 2",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Studio Grand 2 YaC7  Lrg 5.3"
+  },
+  {
+   "bank": 11,
+   "index": 6,
+   "name": "Wonder MW",
+   "categoryCode": 27,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 11,
+   "index": 7,
+   "name": "Wide Vocal Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 11,
+   "index": 8,
+   "name": "The Sign",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 9,
+   "name": "Sweevolving",
+   "categoryCode": 5,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 11,
+   "index": 10,
+   "name": "Waits Upright",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 11,
+   "name": "Wind-up Machine",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "HonkyTonkUpright      Lrg 5.3"
+  },
+  {
+   "bank": 11,
+   "index": 12,
+   "name": "E Piano 2",
+   "categoryCode": 0,
+   "version": "3.04",
+   "pianoA": "DX7 FullTines  Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 13,
+   "name": "Metallic Strings",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "HonkyTonkUpright      Lrg 5.3"
+  },
+  {
+   "bank": 11,
+   "index": 14,
+   "name": "Pluck Arp MW",
+   "categoryCode": 30,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 15,
+   "name": "Strange Hammers",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 16,
+   "name": "ScatTines MW",
+   "categoryCode": 23,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 17,
+   "name": "Pipe Feast",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 18,
+   "name": "Weightless Pad",
+   "categoryCode": 8,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 19,
+   "name": "FREERIDE MW",
+   "categoryCode": 30,
+   "version": "3.04",
+   "pianoA": "Grand Upright YaU3 Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 20,
+   "name": "Jazz Split",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Mellow Upright Bdrf C130 Lrg 5.4"
+  },
+  {
+   "bank": 11,
+   "index": 21,
+   "name": "Detuned Uprights",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Saloon Upright Baumgardt Lrg 5.3"
+  },
+  {
+   "bank": 11,
+   "index": 22,
+   "name": "Davids Lead",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 11,
+   "index": 23,
+   "name": "Hybrid Brass",
+   "categoryCode": 2,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 11,
+   "index": 24,
+   "name": "The Pizz",
+   "categoryCode": 11,
+   "version": "3.04",
+   "pianoA": "Ital Harpsich 1D Lute 5.0"
+  },
+  {
+   "bank": 12,
+   "index": 0,
+   "name": "80s Lead n Pad",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "DX7 FullTines  Lrg 5.4"
+  },
+  {
+   "bank": 12,
+   "index": 1,
+   "name": "Monster Lead",
+   "categoryCode": 6,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 2,
+   "name": "Easy like Mike",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Bright Grand YaS4  Lrg 5.3"
+  },
+  {
+   "bank": 12,
+   "index": 3,
+   "name": "Scotts Salloon",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "HonkyTonkUpright      Lrg 5.3"
+  },
+  {
+   "bank": 12,
+   "index": 4,
+   "name": "Dont Stop Journy",
+   "categoryCode": 22,
+   "version": "3.04",
+   "pianoA": "Grand Imperial Bdorf XL 5.3"
+  },
+  {
+   "bank": 12,
+   "index": 5,
+   "name": "Jojo the Monkey",
+   "categoryCode": 10,
+   "version": "3.04",
+   "pianoA": "Bright Grand YaS4  Lrg 5.3"
+  },
+  {
+   "bank": 12,
+   "index": 6,
+   "name": "No Guitars",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 7,
+   "name": "Filthy Lead",
+   "categoryCode": 1,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 8,
+   "name": "Sledgehammer",
+   "categoryCode": 4294967295,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 9,
+   "name": "Sledghammer",
+   "categoryCode": 5,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 10,
+   "name": "Beatiful in Love",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 11,
+   "name": "80s Alive",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 12,
+   "name": "Piano n Click",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Italian Grand Faz Lrg 5.3"
+  },
+  {
+   "bank": 12,
+   "index": 13,
+   "name": "Wish You There",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 14,
+   "name": "Hard Livin",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 15,
+   "name": "Oye Como Va",
+   "categoryCode": 7,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 16,
+   "name": "Birdland",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 17,
+   "name": "Stevie likes it",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 12,
+   "index": 18,
+   "name": "Run lil Paddy",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 19,
+   "name": "Jump",
+   "categoryCode": 12,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 20,
+   "name": "Brass 1",
+   "categoryCode": 4294967295,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 21,
+   "name": "Hossa Bossa",
+   "categoryCode": 4294967295,
+   "version": "3.04",
+   "pianoA": "Bright Grand YaS4  Lrg 5.3"
+  },
+  {
+   "bank": 12,
+   "index": 22,
+   "name": "Amazing Piano",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "Grand Imperial Bdorf XL 5.3"
+  },
+  {
+   "bank": 12,
+   "index": 23,
+   "name": "Marlene",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 12,
+   "index": 24,
+   "name": "Royal Grand High",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  },
+  {
+   "bank": 13,
+   "index": 0,
+   "name": "Supersticion",
+   "categoryCode": 4294967295,
+   "version": "3.04",
+   "pianoA": "Clavinet D6 6.1"
+  },
+  {
+   "bank": 13,
+   "index": 5,
+   "name": "Marimba",
+   "categoryCode": 21,
+   "version": "3.04",
+   "pianoA": "White Grand XL 6.3"
+  }
+ ],
+ "samples": [
+  {
+   "index": 0,
+   "name": "OrchStrings Legato_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 5138022
+  },
+  {
+   "index": 1,
+   "name": "OrchStrings Leg HiVib_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 5033165
+  },
+  {
+   "index": 2,
+   "name": "OrchStrings Marc HiVib_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 4508877
+  },
+  {
+   "index": 3,
+   "name": "OrchStrings Tremolo_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 4404019
+  },
+  {
+   "index": 4,
+   "name": "OrchStrings Pizzicato_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 5,
+   "name": "ChamberStr Legato_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 4928307
+  },
+  {
+   "index": 6,
+   "name": "ChamberStr Leg Vib_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3984589
+  },
+  {
+   "index": 7,
+   "name": "ChamberStr Leg HiVib_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 4299162
+  },
+  {
+   "index": 8,
+   "name": "ChamberStr Marc HiVib_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 4299162
+  },
+  {
+   "index": 9,
+   "name": "ChamberStr Tremolo_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 4823450
+  },
+  {
+   "index": 10,
+   "name": "ChamberStr Pizzicato_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 1258291
+  },
+  {
+   "index": 12,
+   "name": "StudioStrings Marc Vib_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 7130317
+  },
+  {
+   "index": 13,
+   "name": "StudioStrings Tremolo_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 4928307
+  },
+  {
+   "index": 14,
+   "name": "StudioStrings Pizzicato_KH 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 734003
+  },
+  {
+   "index": 15,
+   "name": "Soft Strings Legato_SR 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3984589
+  },
+  {
+   "index": 16,
+   "name": "Soft Strings Leg LoVib_SR 3.1",
+   "categoryCode": 589826,
+   "version": "3.10",
+   "size": 3774874
+  },
+  {
+   "index": 17,
+   "name": "Full Strings Legato Vib_SR 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 4508877
+  },
+  {
+   "index": 18,
+   "name": "String Orchestra Leg Vib_SR 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 4613734
+  },
+  {
+   "index": 19,
+   "name": "Strings Ensemble Leg_KG 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3879731
+  },
+  {
+   "index": 20,
+   "name": "22-Violins Leg LoVib_SR 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3879731
+  },
+  {
+   "index": 21,
+   "name": "16-Violin Legato_SO 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3984589
+  },
+  {
+   "index": 22,
+   "name": "16-Violin Staccato_SO 3.1",
+   "categoryCode": 589826,
+   "version": "3.10",
+   "size": 943718
+  },
+  {
+   "index": 23,
+   "name": "16-Violins Pizzicato_SO 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 24,
+   "name": "12-Violin Legato_SO 3.1",
+   "categoryCode": 589826,
+   "version": "3.10",
+   "size": 4089446
+  },
+  {
+   "index": 25,
+   "name": "11-Violas Legato_SO 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3460301
+  },
+  {
+   "index": 26,
+   "name": "16-Celli Legato Vibrato_SR 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3774874
+  },
+  {
+   "index": 27,
+   "name": "10-Celli Legato_SO 3.1",
+   "categoryCode": 589826,
+   "version": "3.10",
+   "size": 2936013
+  },
+  {
+   "index": 28,
+   "name": "10-Celli Staccato_SO 3.1",
+   "categoryCode": 589826,
+   "version": "3.10",
+   "size": 734003
+  },
+  {
+   "index": 29,
+   "name": "String Quartet Leg Vib_SR mono 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3774874
+  },
+  {
+   "index": 30,
+   "name": "Combi Strings Leg Vib_SR 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3774874
+  },
+  {
+   "index": 31,
+   "name": "8-Basses Legato_SO 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3040870
+  },
+  {
+   "index": 32,
+   "name": "String Tremolo_SR mono 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 3040870
+  },
+  {
+   "index": 33,
+   "name": "String Pizzicato_SR mono 3.0",
+   "categoryCode": 589826,
+   "version": "3.00",
+   "size": 104858
+  },
+  {
+   "index": 34,
+   "name": "Solo Violin 1 Vibrato_SR mono 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 1677722
+  },
+  {
+   "index": 36,
+   "name": "Solo Cello 1_SR mono 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 1468006
+  },
+  {
+   "index": 37,
+   "name": "Solo Cello 1 Vibrato_SR mono 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 2516582
+  },
+  {
+   "index": 38,
+   "name": "Solo Cello 2 Vibrato_SR 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 3774874
+  },
+  {
+   "index": 39,
+   "name": "Duo Cello Vibrato_SR 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 3250586
+  },
+  {
+   "index": 40,
+   "name": "NyckelHarpa_PS 3.1",
+   "categoryCode": 589825,
+   "version": "3.10",
+   "size": 734003
+  },
+  {
+   "index": 41,
+   "name": "Duo Strings_SR 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 5452595
+  },
+  {
+   "index": 42,
+   "name": "Duo Strings Vibrato_SR 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 4299162
+  },
+  {
+   "index": 43,
+   "name": "Strings Quartet Solo Vib_KG 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 838861
+  },
+  {
+   "index": 44,
+   "name": "Pizzicato 1_DV 3.1",
+   "categoryCode": 589825,
+   "version": "3.10",
+   "size": 419430
+  },
+  {
+   "index": 45,
+   "name": "Pizzicato 2_SR 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 314573
+  },
+  {
+   "index": 46,
+   "name": "Basses Legato_SO 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 2621440
+  },
+  {
+   "index": 47,
+   "name": "Basses Stacc_SO 3.0",
+   "categoryCode": 589825,
+   "version": "3.00",
+   "size": 734003
+  },
+  {
+   "index": 48,
+   "name": "3-Flutes Legato_SO 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 2411725
+  },
+  {
+   "index": 49,
+   "name": "3-Clarinets Legato_SO 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 3040870
+  },
+  {
+   "index": 50,
+   "name": "3-Oboes Legato_SO 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 2306867
+  },
+  {
+   "index": 51,
+   "name": "3-Bassoons Legato_SO 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 2831155
+  },
+  {
+   "index": 52,
+   "name": "Flutes + Clarinets Leg_SR 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 2726298
+  },
+  {
+   "index": 53,
+   "name": "Flutes + Oboe Legato_SR 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 2411725
+  },
+  {
+   "index": 54,
+   "name": "All Winds Legato_SR 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 3250586
+  },
+  {
+   "index": 55,
+   "name": "French Horns 1  Leg_SR 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 2516582
+  },
+  {
+   "index": 56,
+   "name": "French Horns 2  Leg_KH 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 3355443
+  },
+  {
+   "index": 57,
+   "name": "Horns+ Winds Legato_SR 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 3250586
+  },
+  {
+   "index": 58,
+   "name": "3-Trumpets Legato_SO 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 3355443
+  },
+  {
+   "index": 59,
+   "name": "Trumpets Legato_KH 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 3250586
+  },
+  {
+   "index": 60,
+   "name": "3-Trombones Legato_SO 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 2516582
+  },
+  {
+   "index": 61,
+   "name": "Trombones Legato_KH 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 4404019
+  },
+  {
+   "index": 62,
+   "name": "4-Horns Legato_SO 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 2516582
+  },
+  {
+   "index": 63,
+   "name": "Brass Ensemble 1_KG 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 2306867
+  },
+  {
+   "index": 64,
+   "name": "Brass Ensemble 2_KG 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 3984589
+  },
+  {
+   "index": 65,
+   "name": "Brass Section Fall Sing_CL 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 838861
+  },
+  {
+   "index": 66,
+   "name": "Brass Section Pop 1_BR 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 3040870
+  },
+  {
+   "index": 67,
+   "name": "Brass Section Pop 2_BR 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 3040870
+  },
+  {
+   "index": 68,
+   "name": "BrassSection Double 2_CL 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 4613734
+  },
+  {
+   "index": 69,
+   "name": "Brass Section Single_CL 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 3984589
+  },
+  {
+   "index": 70,
+   "name": "Soul Horn Trio_CL 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 3565158
+  },
+  {
+   "index": 71,
+   "name": "Soul Horn Trio+Baryton_CL 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 3774874
+  },
+  {
+   "index": 72,
+   "name": "Orchestral Brass_SR 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 3145728
+  },
+  {
+   "index": 73,
+   "name": "Muted Brass Legato_SR 3.0",
+   "categoryCode": 786434,
+   "version": "3.00",
+   "size": 2621440
+  },
+  {
+   "index": 74,
+   "name": "Chinese Wind Section_CH 3.1",
+   "categoryCode": 786434,
+   "version": "3.10",
+   "size": 1992294
+  },
+  {
+   "index": 75,
+   "name": "Flute_ 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 1258291
+  },
+  {
+   "index": 76,
+   "name": "Flute Vibrato_KG mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 314573
+  },
+  {
+   "index": 77,
+   "name": "Piccolo Flute_ 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 78,
+   "name": "Bolivian Panpipe_PS mono 3.1",
+   "categoryCode": 786433,
+   "version": "3.10",
+   "size": 943718
+  },
+  {
+   "index": 79,
+   "name": "Pan Flute 1_KG mono 3.1",
+   "categoryCode": 786433,
+   "version": "3.10",
+   "size": 209715
+  },
+  {
+   "index": 80,
+   "name": "Panflute  Tremolo Slow_ 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 629146
+  },
+  {
+   "index": 81,
+   "name": "Dream Whistles_PS mono 3.1",
+   "categoryCode": 786433,
+   "version": "3.10",
+   "size": 838861
+  },
+  {
+   "index": 82,
+   "name": "Ney  Flute_BR mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 83,
+   "name": "Nor Flute_BR mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 84,
+   "name": "Bansuri Asian Flute_BR mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 1468006
+  },
+  {
+   "index": 85,
+   "name": "Nordic Whistle_PS mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 1258291
+  },
+  {
+   "index": 86,
+   "name": "Celtic Whistle_PS mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 734003
+  },
+  {
+   "index": 87,
+   "name": "Privilege Flute_PS mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 88,
+   "name": "Privilege Flute Vibrato_PS mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 629146
+  },
+  {
+   "index": 89,
+   "name": "Quena Latin Flute_BR mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 90,
+   "name": "EP Polymoog_BR 3.1",
+   "categoryCode": 655364,
+   "version": "3.10",
+   "size": 209715
+  },
+  {
+   "index": 91,
+   "name": "Bass Square OB8_BR 3.0",
+   "categoryCode": 655363,
+   "version": "3.00",
+   "size": 104858
+  },
+  {
+   "index": 92,
+   "name": "BassnLead M12_BR 3.0",
+   "categoryCode": 655367,
+   "version": "3.00",
+   "size": 2097152
+  },
+  {
+   "index": 93,
+   "name": "Lead Square OB8_BR 3.0",
+   "categoryCode": 655367,
+   "version": "3.00",
+   "size": 524288
+  },
+  {
+   "index": 94,
+   "name": "Lead Standard OB8_BR 3.0",
+   "categoryCode": 655367,
+   "version": "3.00",
+   "size": 1363149
+  },
+  {
+   "index": 100,
+   "name": "Alphorn_BR mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 629146
+  },
+  {
+   "index": 105,
+   "name": "Tenor Saxophone_KG mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 104858
+  },
+  {
+   "index": 106,
+   "name": "Trumpet 1_ST mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 107,
+   "name": "Muted Trumpet 1_ST 3.1",
+   "categoryCode": 786433,
+   "version": "3.10",
+   "size": 1677722
+  },
+  {
+   "index": 108,
+   "name": "Muted Trumpet 2_ST mono 3.1",
+   "categoryCode": 786433,
+   "version": "3.10",
+   "size": 1468006
+  },
+  {
+   "index": 109,
+   "name": "Trombone_ST 3.1",
+   "categoryCode": 786433,
+   "version": "3.10",
+   "size": 1048576
+  },
+  {
+   "index": 110,
+   "name": "Muted Trombone_ST 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 1048576
+  },
+  {
+   "index": 111,
+   "name": "Tenor Trombone_SO 3.1",
+   "categoryCode": 786433,
+   "version": "3.10",
+   "size": 629146
+  },
+  {
+   "index": 112,
+   "name": "Bass Trombone_SO 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 1048576
+  },
+  {
+   "index": 113,
+   "name": "Bagpipe Combi_BR mono 3.0",
+   "categoryCode": 786433,
+   "version": "3.00",
+   "size": 838861
+  },
+  {
+   "index": 114,
+   "name": "Strings- Brass_SR stereo 3.0",
+   "categoryCode": 851968,
+   "version": "3.00",
+   "size": 3250586
+  },
+  {
+   "index": 115,
+   "name": "Wind-String-Brass_SR 3.0",
+   "categoryCode": 851968,
+   "version": "3.00",
+   "size": 3250586
+  },
+  {
+   "index": 116,
+   "name": "Ashbory Bass Finger_BS mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 419430
+  },
+  {
+   "index": 117,
+   "name": "Contra Bass Finger_BS mono 3.1",
+   "categoryCode": 65536,
+   "version": "3.10",
+   "size": 838861
+  },
+  {
+   "index": 118,
+   "name": "Contra Bass Fing Vib_BS mono 3.1",
+   "categoryCode": 65536,
+   "version": "3.10",
+   "size": 943718
+  },
+  {
+   "index": 119,
+   "name": "Contra Bass Plucked_ST mono 3.1",
+   "categoryCode": 65536,
+   "version": "3.10",
+   "size": 629146
+  },
+  {
+   "index": 120,
+   "name": "Bass Flageolet_BR mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 419430
+  },
+  {
+   "index": 121,
+   "name": "Fretless Bass_BR mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 1363149
+  },
+  {
+   "index": 122,
+   "name": "Bass Guitar_DV mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 524288
+  },
+  {
+   "index": 123,
+   "name": "Fend Jazz Fing Direct_ST mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 1048576
+  },
+  {
+   "index": 124,
+   "name": "Fend Jazz Fing Preamp_ST mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 125,
+   "name": "Fend Jazz Plectr Direct_CL mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 1363149
+  },
+  {
+   "index": 126,
+   "name": "Fend Jazz Plectr Preamp_ST mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 1363149
+  },
+  {
+   "index": 127,
+   "name": "Fend Prec Direct_ST mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 128,
+   "name": "Fend Prec Fing Damp_BS mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 419430
+  },
+  {
+   "index": 129,
+   "name": "Fend Prec Pick Damp_BS mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 314573
+  },
+  {
+   "index": 130,
+   "name": "Fend Prec Preamp_ST mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 131,
+   "name": "Hagstrom H8 Pick Damp_BS mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 734003
+  },
+  {
+   "index": 132,
+   "name": "Hofner 500-1 Pick_BS mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 629146
+  },
+  {
+   "index": 133,
+   "name": "BCL Slap Bass_BR mono 3.0",
+   "categoryCode": 65536,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 134,
+   "name": "Steel Guitar_DV mono 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 135,
+   "name": "Steel Guitar Finger_DV mono 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 136,
+   "name": "Overland Guitar_PS mono 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 137,
+   "name": "Nylon Guitar_DV mono 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 734003
+  },
+  {
+   "index": 138,
+   "name": "12 String Guitar1_DV mono 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 1677722
+  },
+  {
+   "index": 139,
+   "name": "Les Paul Neck-mic_SW mono 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 1048576
+  },
+  {
+   "index": 140,
+   "name": "Lute Harp Soft_PS 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 734003
+  },
+  {
+   "index": 144,
+   "name": "Koto_BR mono 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 629146
+  },
+  {
+   "index": 145,
+   "name": "Celtic Harp_PS 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 146,
+   "name": "Finnish Kantele_PS 3.1",
+   "categoryCode": 327680,
+   "version": "3.10",
+   "size": 5138022
+  },
+  {
+   "index": 147,
+   "name": "Indian Santoor_PS 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 2202010
+  },
+  {
+   "index": 148,
+   "name": "Indian Surmantal_PS 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 2516582
+  },
+  {
+   "index": 149,
+   "name": "Persian Santur_PS 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 2621440
+  },
+  {
+   "index": 150,
+   "name": "Cimbalom Hard_PS 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 2516582
+  },
+  {
+   "index": 151,
+   "name": "Cimbalom Harm_PS 3.0",
+   "categoryCode": 327680,
+   "version": "3.00",
+   "size": 2306867
+  },
+  {
+   "index": 152,
+   "name": "Ukrainian Bandura_PS mono 3.1",
+   "categoryCode": 327680,
+   "version": "3.10",
+   "size": 1677722
+  },
+  {
+   "index": 153,
+   "name": "Marimba_ST mono 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 209715
+  },
+  {
+   "index": 154,
+   "name": "Xylophone_KG mono 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 104858
+  },
+  {
+   "index": 155,
+   "name": "Vibes_DV mono 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 156,
+   "name": "Metallophone_DV 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 1048576
+  },
+  {
+   "index": 157,
+   "name": "Kalimba_KG mono 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 104858
+  },
+  {
+   "index": 158,
+   "name": "Mbira_PS 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 734003
+  },
+  {
+   "index": 159,
+   "name": "Celeste_ST mono 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 838861
+  },
+  {
+   "index": 160,
+   "name": "J-celeste_PS mono 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 838861
+  },
+  {
+   "index": 161,
+   "name": "Himalayan_BR mono 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 734003
+  },
+  {
+   "index": 162,
+   "name": "Small Bells_SO 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 163,
+   "name": "Bells_ST 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 1992294
+  },
+  {
+   "index": 164,
+   "name": "Small Chimes_ST 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 1887437
+  },
+  {
+   "index": 165,
+   "name": "TubularBells_ST 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 2726298
+  },
+  {
+   "index": 166,
+   "name": "Crotales_ST 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 1363149
+  },
+  {
+   "index": 167,
+   "name": "Glockenspiel 1_KG mono 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 209715
+  },
+  {
+   "index": 168,
+   "name": "Glockenspiel 2_KG mono 3.1",
+   "categoryCode": 458753,
+   "version": "3.10",
+   "size": 104858
+  },
+  {
+   "index": 169,
+   "name": "Belltower Gefle_PS 3.0",
+   "categoryCode": 458753,
+   "version": "3.00",
+   "size": 1677722
+  },
+  {
+   "index": 170,
+   "name": "Church Bells_SO 3.1",
+   "categoryCode": 458753,
+   "version": "3.10",
+   "size": 2516582
+  },
+  {
+   "index": 171,
+   "name": "DX7IIC FineTines_BR mono 3.0",
+   "categoryCode": 524288,
+   "version": "3.00",
+   "size": 2097152
+  },
+  {
+   "index": 172,
+   "name": "Piano80_PS mono 3.0",
+   "categoryCode": 524288,
+   "version": "3.00",
+   "size": 2202010
+  },
+  {
+   "index": 173,
+   "name": "Acoustic Piano 3_KG mono 3.0",
+   "categoryCode": 524288,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 174,
+   "name": "Piano Korg M1_Korg mono 3.0",
+   "categoryCode": 524288,
+   "version": "3.00",
+   "size": 419430
+  },
+  {
+   "index": 175,
+   "name": "Toy Piano_DV stereo 3.0",
+   "categoryCode": 524288,
+   "version": "3.00",
+   "size": 1258291
+  },
+  {
+   "index": 176,
+   "name": "Organ Flute 1_DV 3.0",
+   "categoryCode": 393216,
+   "version": "3.00",
+   "size": 2202010
+  },
+  {
+   "index": 177,
+   "name": "Organ Flute 3_DV 3.0",
+   "categoryCode": 393216,
+   "version": "3.00",
+   "size": 1468006
+  },
+  {
+   "index": 178,
+   "name": "G2 AnaClassic 1_CL stereo 3.0",
+   "categoryCode": 655364,
+   "version": "3.00",
+   "size": 1992294
+  },
+  {
+   "index": 179,
+   "name": "Cathedral Organ 3_SR 3.0",
+   "categoryCode": 393216,
+   "version": "3.00",
+   "size": 2516582
+  },
+  {
+   "index": 180,
+   "name": "Carina1 Accordion_PS mono 3.0",
+   "categoryCode": 196608,
+   "version": "3.00",
+   "size": 629146
+  },
+  {
+   "index": 181,
+   "name": "Carina4 Accordion_PS mono 3.0",
+   "categoryCode": 196608,
+   "version": "3.00",
+   "size": 1572864
+  },
+  {
+   "index": 182,
+   "name": "Weltmeister 4_PS mono 3.0",
+   "categoryCode": 196608,
+   "version": "3.00",
+   "size": 2306867
+  },
+  {
+   "index": 183,
+   "name": "Victorini Accordion 1_PS 3.1",
+   "categoryCode": 196608,
+   "version": "3.10",
+   "size": 1887437
+  },
+  {
+   "index": 184,
+   "name": "Victorini Accordion 2_PS 3.0",
+   "categoryCode": 196608,
+   "version": "3.00",
+   "size": 629146
+  },
+  {
+   "index": 185,
+   "name": "Orfeo Accordion 1_PS mono 3.1",
+   "categoryCode": 196608,
+   "version": "3.10",
+   "size": 734003
+  },
+  {
+   "index": 186,
+   "name": "Orfeo Accordion 2_PS mono 3.1",
+   "categoryCode": 196608,
+   "version": "3.10",
+   "size": 629146
+  },
+  {
+   "index": 187,
+   "name": "Orfeo Accordion 3_PS mono 3.1",
+   "categoryCode": 196608,
+   "version": "3.10",
+   "size": 314573
+  },
+  {
+   "index": 188,
+   "name": "Melodica Fast_PS mono 3.1",
+   "categoryCode": 196608,
+   "version": "3.10",
+   "size": 419430
+  },
+  {
+   "index": 189,
+   "name": "Melodica Slow_PS mono 3.0",
+   "categoryCode": 196608,
+   "version": "3.00",
+   "size": 524288
+  },
+  {
+   "index": 190,
+   "name": "Harmonica_DV mono 3.1",
+   "categoryCode": 196608,
+   "version": "3.10",
+   "size": 419430
+  },
+  {
+   "index": 191,
+   "name": "Bluesharp_BR mono 3.1",
+   "categoryCode": 196608,
+   "version": "3.10",
+   "size": 209715
+  },
+  {
+   "index": 198,
+   "name": "Angelic Choir 4 ah_PS 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 2726298
+  },
+  {
+   "index": 199,
+   "name": "Angelic Choir 4 oh_PS 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3040870
+  },
+  {
+   "index": 200,
+   "name": "Angelic Choir6 Oh_PS 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3145728
+  },
+  {
+   "index": 201,
+   "name": "Big Choir_SO 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3250586
+  },
+  {
+   "index": 202,
+   "name": "Boys Choir Vib_KH 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3355443
+  },
+  {
+   "index": 203,
+   "name": "Boys Choir_KH 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3355443
+  },
+  {
+   "index": 204,
+   "name": "Choir Mixed Soft_SR 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3250586
+  },
+  {
+   "index": 205,
+   "name": "Female voices ah_SR 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 2516582
+  },
+  {
+   "index": 206,
+   "name": "Female Voices Oh_SR 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 1992294
+  },
+  {
+   "index": 207,
+   "name": "Small Choir Fem ah Soft_CL 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3250586
+  },
+  {
+   "index": 208,
+   "name": "Small Choir Fem ah_CL 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3355443
+  },
+  {
+   "index": 209,
+   "name": "Small Choir Fem oh Soft_CL 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3040870
+  },
+  {
+   "index": 210,
+   "name": "Small Choir Fem oh_CL 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3040870
+  },
+  {
+   "index": 211,
+   "name": "Small Choir Male ah Soft_CL 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3565158
+  },
+  {
+   "index": 212,
+   "name": "Small Choir Male ah_CL 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3355443
+  },
+  {
+   "index": 213,
+   "name": "Small Choir Male oh Soft_CL 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3460301
+  },
+  {
+   "index": 214,
+   "name": "Small Choir Male oh_CL 3.0",
+   "categoryCode": 720896,
+   "version": "3.00",
+   "size": 3565158
+  },
+  {
+   "index": 215,
+   "name": "ARP Quadra Str8 4 1_BR mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 2411725
+  },
+  {
+   "index": 216,
+   "name": "Crumar Performer Str1_BR mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1677722
+  },
+  {
+   "index": 217,
+   "name": "Hohn StrMelody2_BR mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1258291
+  },
+  {
+   "index": 218,
+   "name": "Korg Delta Strings8+4_BR mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1258291
+  },
+  {
+   "index": 219,
+   "name": "ELKA Rhapsodie Str1_BR mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1468006
+  },
+  {
+   "index": 220,
+   "name": "Eminent 310 Str FullReg_PH mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1048576
+  },
+  {
+   "index": 221,
+   "name": "Eminent 310 Str L 8+4_PH mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1258291
+  },
+  {
+   "index": 222,
+   "name": "Farf Polychrome Str 8+4_BR mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1992294
+  },
+  {
+   "index": 223,
+   "name": "GodwinSymphony 8+4_BR mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1992294
+  },
+  {
+   "index": 224,
+   "name": "Logan Str Melody 8+4_PH mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1363149
+  },
+  {
+   "index": 225,
+   "name": "Logan Str Melody16+8+4_PH mono 3.0",
+   "categoryCode": 589827,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 226,
+   "name": "3 Violins Mellotron_MkII Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 1782579
+  },
+  {
+   "index": 227,
+   "name": "2 Violins1 Mellotron_M400 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 2306867
+  },
+  {
+   "index": 228,
+   "name": "16 Violin Mellotron_M400 Sml Stereo 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 3984589
+  },
+  {
+   "index": 229,
+   "name": "Celeste Mellotron_M300 Sml mono 3.1",
+   "categoryCode": 1048576,
+   "version": "3.10",
+   "size": 734003
+  },
+  {
+   "index": 230,
+   "name": "Flute Mellotron_MkII Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 1468006
+  },
+  {
+   "index": 231,
+   "name": "Guitar Mellotron_MKI Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 232,
+   "name": "MixCustChoirMellotron_M400 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 233,
+   "name": "Boys Choir Mellotron_M400 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 1153434
+  },
+  {
+   "index": 234,
+   "name": "Recorder Mellotron_M400 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 235,
+   "name": "Slow Vibra Mellotron_M300 Sml mono 3.1",
+   "categoryCode": 1048576,
+   "version": "3.10",
+   "size": 1258291
+  },
+  {
+   "index": 236,
+   "name": "Rock Guitar Mellotron_MKII Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 1258291
+  },
+  {
+   "index": 237,
+   "name": "Orchestral Mellotron_M400 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 3879731
+  },
+  {
+   "index": 238,
+   "name": "SoloViolin Chamberlin_UU Sml mono 3.1",
+   "categoryCode": 1048576,
+   "version": "3.10",
+   "size": 2516582
+  },
+  {
+   "index": 239,
+   "name": "3 Violins Chamberlin_MMaster Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 2621440
+  },
+  {
+   "index": 241,
+   "name": "Bassoon Chamberlin_M25 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 1363149
+  },
+  {
+   "index": 242,
+   "name": "Double Bass Chamberlin_UU Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 2202010
+  },
+  {
+   "index": 243,
+   "name": "Female Voice Chamberlin_M25 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 943718
+  },
+  {
+   "index": 244,
+   "name": "Oboe Chamberlin_M35 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 2411725
+  },
+  {
+   "index": 245,
+   "name": "OpenTrumpet Chamberlin_M35 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 1992294
+  },
+  {
+   "index": 246,
+   "name": "Trombone Chamberlin_MMaster Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 1677722
+  },
+  {
+   "index": 247,
+   "name": "BassClarinet Chamberlin_MMaster Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 2306867
+  },
+  {
+   "index": 248,
+   "name": "HarpArpeggioChamberlin_M35 Sml mono 3.0",
+   "categoryCode": 1048576,
+   "version": "3.00",
+   "size": 4404019
+  },
+  {
+   "index": 249,
+   "name": "G2 Eighties_CL stereo 3.0",
+   "categoryCode": 655364,
+   "version": "3.00",
+   "size": 2202010
+  },
+  {
+   "index": 250,
+   "name": "G2 Stage Key_CL stereo 3.0",
+   "categoryCode": 655364,
+   "version": "3.00",
+   "size": 1468006
+  },
+  {
+   "index": 251,
+   "name": "Shakaky",
+   "categoryCode": 917504,
+   "version": "3.00",
+   "size": 524288
+  }
+ ],
+ "synths": [
+  {
+   "bank": 0,
+   "index": 0,
+   "name": "Soft Pad 1",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 1,
+   "name": "Soft Pad 2",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 2,
+   "name": "Warm Pad 1",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 3,
+   "name": "Warm Pad 2",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 4,
+   "name": "Supersaw Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 5,
+   "name": "Detuning Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 6,
+   "name": "Airy Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 7,
+   "name": "Southern Shores",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 8,
+   "name": "Sweet Saw Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 9,
+   "name": "Lush PWM Pad MW",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 10,
+   "name": "Pulse Sweep Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 11,
+   "name": "Sweet Squares",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 12,
+   "name": "Crisp Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 13,
+   "name": "Wheel Detune",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 14,
+   "name": "Glass Shimmer",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 15,
+   "name": "Saw Charm",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 16,
+   "name": "Glass Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 17,
+   "name": "Burning Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 18,
+   "name": "Thick Saw Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 19,
+   "name": "Supersweep",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 20,
+   "name": "Superpulse Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 21,
+   "name": "Wave Strings",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 22,
+   "name": "TriangularBreeze",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 23,
+   "name": "Bell Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 24,
+   "name": "Soft Octaves",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 25,
+   "name": "Floating Apart",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 26,
+   "name": "Otherlands",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 27,
+   "name": "Saw Static",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 28,
+   "name": "Thinning Saws",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 29,
+   "name": "Flute-Saw Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 30,
+   "name": "Remember Andy",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 31,
+   "name": "Overtones",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 32,
+   "name": "Fathoms",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 33,
+   "name": "Bell Sweep",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 34,
+   "name": "Square Fizz MW",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 35,
+   "name": "Dark PWM",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 36,
+   "name": "Sub Mix Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 37,
+   "name": "Flute-Bell Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 38,
+   "name": "Orchestra Sweep",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 39,
+   "name": "Hybrid Orch Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 40,
+   "name": "Hybrid Wind Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 41,
+   "name": "OrchStrings Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 42,
+   "name": "Feminine Ah Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 43,
+   "name": "Feminine Oh Pad",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 44,
+   "name": "Swirly Gazzz",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 45,
+   "name": "Fat Saws MW",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 46,
+   "name": "Synth Strings",
+   "categoryCode": 655361,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 47,
+   "name": "Etheric",
+   "categoryCode": 589827,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 48,
+   "name": "Simple Machine",
+   "categoryCode": 589827,
+   "version": "3.00"
+  },
+  {
+   "bank": 0,
+   "index": 49,
+   "name": "Nord Ensemble",
+   "categoryCode": 589827,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 0,
+   "name": "Electric Finger",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 1,
+   "name": "2 Osc M Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 2,
+   "name": "Big Detuned Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 3,
+   "name": "Huge Glide Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 4,
+   "name": "Paper Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 5,
+   "name": "Punchy Sync Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 6,
+   "name": "Rude Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 7,
+   "name": "Simple Saw Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 8,
+   "name": "Slippery Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 9,
+   "name": "Snap Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 10,
+   "name": "Analog Funk",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 11,
+   "name": "Minos M Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 12,
+   "name": "Mischief M Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 13,
+   "name": "Acid Bassline",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 14,
+   "name": "Dub LFO MW",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 15,
+   "name": "Living Sub",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 16,
+   "name": "Vintage Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 17,
+   "name": "MildDistBass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 18,
+   "name": "Dirty PWM Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 19,
+   "name": "DoublSineBass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 20,
+   "name": "Deep Square",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 21,
+   "name": "Formant Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 22,
+   "name": "Baseline Bell",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 23,
+   "name": "Syncho Bass 2",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 24,
+   "name": "Chip Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 25,
+   "name": "Mad String Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 26,
+   "name": "Ana DX Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 27,
+   "name": "Mechanic FM Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 28,
+   "name": "FM Hard Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 29,
+   "name": "FM Hard Bass 2",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 30,
+   "name": "FM Stomp Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 31,
+   "name": "Filter J Bass",
+   "categoryCode": 655363,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 32,
+   "name": "Versatile Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 33,
+   "name": "Creamy M Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 34,
+   "name": "M Trilogy",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 35,
+   "name": "Bowed M Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 36,
+   "name": "Growling M Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 37,
+   "name": "Fifth Saw MW",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 38,
+   "name": "Jen Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 39,
+   "name": "Replica Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 40,
+   "name": "Fast Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 41,
+   "name": "Drive Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 42,
+   "name": "Bright Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 43,
+   "name": "Fat Fifth Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 44,
+   "name": "Funky Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 45,
+   "name": "Hard Square Sync",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 46,
+   "name": "Screamy Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 47,
+   "name": "Sharp Sync Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 48,
+   "name": "Simple Sine Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 1,
+   "index": 49,
+   "name": "Fluctuations",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 0,
+   "name": "Resonant M Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 1,
+   "name": "Feedback Pulse",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 2,
+   "name": "Thinner",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 3,
+   "name": "Machine Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 4,
+   "name": "Soft Sync Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 5,
+   "name": "Harsh Square",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 6,
+   "name": "RnB Whistle",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 7,
+   "name": "Tuna Square",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 8,
+   "name": "Classic Glide",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 9,
+   "name": "Fat Swell",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 10,
+   "name": "Brutal Fifth",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 11,
+   "name": "Harsh FM Lead",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 12,
+   "name": "Velocity Sync MW",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 13,
+   "name": "Orfeo Drive",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 14,
+   "name": "Arcade Drop",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 15,
+   "name": "Psyncho",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 16,
+   "name": "Feedback Sync",
+   "categoryCode": 655367,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 17,
+   "name": "Big Riff Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 18,
+   "name": "Jam Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 19,
+   "name": "Punchy Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 20,
+   "name": "Warm Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 21,
+   "name": "Smooth Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 22,
+   "name": "Thin Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 23,
+   "name": "Soft Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 24,
+   "name": "Sand Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 25,
+   "name": "Gritty Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 26,
+   "name": "Short Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 27,
+   "name": "Super Saw Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 28,
+   "name": "Old School Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 29,
+   "name": "Metal Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 30,
+   "name": "Orch Syn Brass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 31,
+   "name": "OB Horns",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 32,
+   "name": "Thick Horns",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 33,
+   "name": "Saw Charm 2",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 34,
+   "name": "Vanity Saws",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 35,
+   "name": "Superdrive",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 36,
+   "name": "Red Pill",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 37,
+   "name": "Airy Saws",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 38,
+   "name": "Simple PWM",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 39,
+   "name": "Phasing Saws",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 40,
+   "name": "UniSaws 1",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 41,
+   "name": "UniSaws 2",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 42,
+   "name": "UniSaws 3",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 43,
+   "name": "UniSaws 4",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 44,
+   "name": "UniSaw Sub",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 45,
+   "name": "Supersaw Air",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 46,
+   "name": "Supersaw Air 2",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 47,
+   "name": "Saw Mix LFO",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 48,
+   "name": "Synth Trumpet",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 2,
+   "index": 49,
+   "name": "M Trumpets",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 0,
+   "name": "M Tuba",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 1,
+   "name": "Wave Wood",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 2,
+   "name": "Sax Wave Comp",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 3,
+   "name": "Blue Pill",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 4,
+   "name": "Supersauce MW",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 5,
+   "name": "M Recorder",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 6,
+   "name": "Simple FM Flute",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 7,
+   "name": "SynStrings-Winds",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 8,
+   "name": "Lush SStrings",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 9,
+   "name": "Staccato PWM",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 10,
+   "name": "PWM Strings",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 11,
+   "name": "M Viola",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 12,
+   "name": "Vel Polysynth",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 13,
+   "name": "Detuning Saws",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 14,
+   "name": "Bowed M Comp",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 15,
+   "name": "Mod Explorer",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 16,
+   "name": "Vocality",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 17,
+   "name": "Clean Chords",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 18,
+   "name": "Crystal Keys",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 19,
+   "name": "Glitch Keys",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 20,
+   "name": "Funky Keys",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 21,
+   "name": "M Xylophone",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 22,
+   "name": "Comping Squares",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 23,
+   "name": "Sweet Harmonics",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 24,
+   "name": "Vocal Saw Comp",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 25,
+   "name": "Expressive Saw",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 26,
+   "name": "BP Drive Comp",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 27,
+   "name": "DKeys",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 28,
+   "name": "Simple M Pluck",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 29,
+   "name": "Funky Sync Saws",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 30,
+   "name": "Bright Poly Keys",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 31,
+   "name": "M Harpsi",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 32,
+   "name": "Super M Pluck",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 33,
+   "name": "Tri Pluck",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 34,
+   "name": "Eight Pluck",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 35,
+   "name": "Clavi Pluxx",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 36,
+   "name": "FM Kalimba",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 37,
+   "name": "FM Kalimba 2",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 38,
+   "name": "Bandura Glass",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 39,
+   "name": "Soft Metal",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 40,
+   "name": "2nd Spectra Comp",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 41,
+   "name": "Simplistic Comp",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 42,
+   "name": "Swatty",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 43,
+   "name": "Noise Attack",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 44,
+   "name": "Metal Flakes",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 45,
+   "name": "Wave Tines",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 46,
+   "name": "Kitch Keys",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 47,
+   "name": "Sticky Wave",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 48,
+   "name": "Brass Key",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 3,
+   "index": 49,
+   "name": "Glass Drops",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 0,
+   "name": "Formant Fun",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 1,
+   "name": "Throat Solo",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 2,
+   "name": "Feather Strings",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 3,
+   "name": "Velocity Organ",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 4,
+   "name": "Velocity Organ 2",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 5,
+   "name": "BP Wave Organ",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 6,
+   "name": "Simple Vib Org 1",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 7,
+   "name": "Simple Vib Org 2",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 8,
+   "name": "Seventh LFO",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 9,
+   "name": "Super Organ Air",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 10,
+   "name": "Air Organ Flute",
+   "categoryCode": 655364,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 11,
+   "name": "Amplified Keys",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 12,
+   "name": "Basic Keys",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 13,
+   "name": "Chorus Keys",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 14,
+   "name": "Clock Keys",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 15,
+   "name": "Synth Clavinet",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 16,
+   "name": "Electric Piano 1",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 17,
+   "name": "Electric Piano 2",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 18,
+   "name": "Electric Piano 3",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 19,
+   "name": "Electric Piano 4",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 20,
+   "name": "Electric Piano 5",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 21,
+   "name": "Electric Piano 6",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 22,
+   "name": "Electric Piano 7",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 23,
+   "name": "Electric Piano 8",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 24,
+   "name": "Velocity Keys",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 25,
+   "name": "Broken FM Keys",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 26,
+   "name": "Synth Piano",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 27,
+   "name": "Electric Piano 9",
+   "categoryCode": 524288,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 28,
+   "name": "Gamelan",
+   "categoryCode": 458753,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 29,
+   "name": "Temple FM",
+   "categoryCode": 458753,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 30,
+   "name": "Rich Marimba",
+   "categoryCode": 458753,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 31,
+   "name": "Klang",
+   "categoryCode": 458753,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 32,
+   "name": "Metal Mayhem 1",
+   "categoryCode": 458753,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 33,
+   "name": "Metal Mayhem 2",
+   "categoryCode": 458753,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 34,
+   "name": "Space Carnival",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 35,
+   "name": "PWM Drive Arp",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 36,
+   "name": "Seq Blip 1",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 37,
+   "name": "Seq Blip 2",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 38,
+   "name": "Seq Blip 3",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 39,
+   "name": "Hold the Sample2",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 40,
+   "name": "SnH Frenzy",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 41,
+   "name": "Saw Moddy",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 42,
+   "name": "Sequence Nails",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 43,
+   "name": "Random Bells",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 44,
+   "name": "Picking Machine",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 45,
+   "name": "DCO Saw Bass",
+   "categoryCode": 1114112,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 46,
+   "name": "Rainy Tent",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 47,
+   "name": "Square Storm",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 48,
+   "name": "Broken Decay",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 4,
+   "index": 49,
+   "name": "Filter Pitch",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 0,
+   "name": "Atom Spectre",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 1,
+   "name": "Algoritm Pad",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 2,
+   "name": "Early Birds",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 3,
+   "name": "Rez Noise Atk",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 4,
+   "name": "Tri Portamento",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 5,
+   "name": "Slowscape",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 6,
+   "name": "Spectral Morph",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 7,
+   "name": "Quivering Tri",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 8,
+   "name": "Submerge",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 9,
+   "name": "Velocity Noise",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 10,
+   "name": "Rez Noise Atk 2",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 11,
+   "name": "Tri Portamento 2",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 12,
+   "name": "Noisy Squares",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 13,
+   "name": "Leaking Air",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 14,
+   "name": "Jingle Talk",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 15,
+   "name": "Flute Noise",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 16,
+   "name": "45 rpm",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 17,
+   "name": "Syncho Bass",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 18,
+   "name": "Hold the Sample1",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 19,
+   "name": "Falling Bell",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 20,
+   "name": "Reverse Bell",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 21,
+   "name": "Reverse Dream",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 22,
+   "name": "Birdie Nam Nam",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 23,
+   "name": "Steam Leak",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 24,
+   "name": "Wheel Pitch",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 25,
+   "name": "BP Noise",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 26,
+   "name": "Vault 13",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 27,
+   "name": "Rising MW",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 28,
+   "name": "Whistle",
+   "categoryCode": 262144,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 29,
+   "name": "Short Bells",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 30,
+   "name": "Velocity Pluck",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 31,
+   "name": "Bell Winds",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 32,
+   "name": "Bent Square",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 33,
+   "name": "Feedback RM",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 34,
+   "name": "Bright BP",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 35,
+   "name": "Ping",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 36,
+   "name": "Soul Horn Drive",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 37,
+   "name": "Old Bell",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 38,
+   "name": "Springy",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 39,
+   "name": "VeloSync",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 40,
+   "name": "Octave Jumper",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 41,
+   "name": "Slynky",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 42,
+   "name": "Metal Bar",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 43,
+   "name": "Hybrid Sub Brass",
+   "categoryCode": 917504,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 44,
+   "name": "Rez Kick 1",
+   "categoryCode": 131072,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 45,
+   "name": "Rez Kick 2",
+   "categoryCode": 131072,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 46,
+   "name": "Sine Drum",
+   "categoryCode": 131072,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 47,
+   "name": "Noisy Snare",
+   "categoryCode": 131072,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 48,
+   "name": "Simple Hats",
+   "categoryCode": 131072,
+   "version": "3.00"
+  },
+  {
+   "bank": 5,
+   "index": 49,
+   "name": "Hat Claps",
+   "categoryCode": 131072,
+   "version": "3.00"
+  },
+  {
+   "bank": 6,
+   "index": 0,
+   "name": "Juno",
+   "categoryCode": 655364,
+   "version": "3.00"
+  }
+ ],
+ "songs": [
+  {
+   "bank": 0,
+   "index": 0,
+   "name": "Grand Pianos",
+   "version": "3.00",
+   "programs": [
+    "Royal Grand 3D",
+    "Velvet Grand",
+    "Grand Imperial",
+    "Italian Grand MW",
+    "Studio Grand 2"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 1,
+   "name": "Upright Pianos",
+   "version": "3.00",
+   "programs": [
+    "Bambino Upright",
+    "Grand Upright",
+    "Romantic Upright",
+    "Blue Swede",
+    "Rain Piano"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 2,
+   "name": "EPianos 1",
+   "version": "3.00",
+   "programs": [
+    "Nefertiti Mk I",
+    "Blue Mk II",
+    "Sparkle Top MW",
+    "Tight Tines MW",
+    "Rotor Mk I"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 3,
+   "name": "EPianos 2",
+   "version": "3.00",
+   "programs": [
+    "DX FullTines",
+    "Layer Piano",
+    "Late 80s Summer",
+    "Piano Cake MW",
+    "Piano Layers MW"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 4,
+   "name": "B3 Organs",
+   "version": "3.00",
+   "programs": [
+    "B3 Jazzy Joey",
+    "B3 Soft Split",
+    "B3 Indigo",
+    "B3 Full",
+    "B3 Bullfighter"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 5,
+   "name": "Clavinets",
+   "version": "3.00",
+   "programs": [
+    "Filter Clav AT",
+    "Clavinet DA",
+    "Slapped Clav",
+    "Amped D6",
+    "Clav B3 Rotary"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 6,
+   "name": "Piano Pads",
+   "version": "3.00",
+   "programs": [
+    "Paradise Pad",
+    "Velvet MW Pad",
+    "Nefertiti Pad",
+    "All Those Days",
+    "Royal Pad MW"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 7,
+   "name": "Super Synths",
+   "version": "3.00",
+   "programs": [
+    "Airy Saws MW",
+    "Tomita Str MW",
+    "Air Organ Wheel",
+    "Silk Pad",
+    "Formant SuperArp"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 8,
+   "name": "Orchestral",
+   "version": "3.00",
+   "programs": [
+    "Composers Seat",
+    "Orch Winds Split",
+    "Small Ensemble",
+    "Soft Strings MW",
+    "Orch Grand Vln"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 9,
+   "name": "Mellotron",
+   "version": "3.00",
+   "programs": [
+    "Mello Vlns Flute",
+    "Mello Guit Vibes",
+    "Jazz Tapes",
+    "Mello Pad",
+    "Mellotron Split"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 10,
+   "name": "Sledgehammer",
+   "version": "3.00",
+   "programs": [
+    "Sledghammer",
+    "Brass 1",
+    "Royal Grand 3D",
+    "Royal Grand 3D",
+    "Royal Grand 3D"
+   ]
+  },
+  {
+   "bank": 0,
+   "index": 11,
+   "name": "Amazingers",
+   "version": "3.00",
+   "programs": [
+    "Royal Grand 3D",
+    "Marimba",
+    "Royal Grand 3D",
+    "Royal Grand 3D",
+    "Royal Grand 3D"
+   ]
+  },
+  {
+   "bank": 1,
+   "index": 0,
+   "name": "Summer Boys",
+   "version": "3.00",
+   "programs": [
+    "80s Lead n Pad",
+    "Run lil Paddy",
+    "HybridStrings MW",
+    "HybridStrings MW",
+    "Royal Grand 3D"
+   ]
+  },
+  {
+   "bank": 1,
+   "index": 1,
+   "name": "Aerzte",
+   "version": "3.00",
+   "programs": [
+    "Royal Grand 3D",
+    "Stevie likes it",
+    "B3 Full",
+    "Wurlitzer 2",
+    "Royal Grand 3D"
+   ]
+  }
+ ],
+ "sampFreeBlocks": 568
+}
