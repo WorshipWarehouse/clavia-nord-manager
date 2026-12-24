@@ -7,11 +7,12 @@ public enum ConnectionState { Disconnected, Connecting, Connected, Failed }
 
 public sealed class DeviceService : IDisposable
 {
-    private LibUsbNordDevice? device;
+    private INordDevice? device;
     private NordClient? client;
 
     public ConnectionState State { get; private set; } = ConnectionState.Disconnected;
     public NordClient? Client => client;
+    public bool IsSimulated { get; private set; }
     public string? LastError { get; private set; }
 
     public ushort VendorId => device?.VendorId ?? 0;
@@ -33,15 +34,45 @@ public sealed class DeviceService : IDisposable
             await newClient.ConnectAsync(ct);
             device = newDevice;
             client = newClient;
+            IsSimulated = false;
             newDevice.Disconnected += OnDeviceDisconnected;
             LastError = null;
             SetState(ConnectionState.Connected);
+        }
+        catch (NordException ex) when (ex.Error is NordError.DeviceNotFound)
+        {
+            // No keyboard attached — fall back to the offline snapshot so the app stays usable.
+            newClient.Dispose();
+            newDevice.Dispose();
+            await ConnectSimulatedAsync(ct);
         }
         catch (NordException ex)
         {
             LastError = ex.Message;
             newClient.Dispose();
             newDevice.Dispose();
+            SetState(ConnectionState.Failed);
+        }
+    }
+
+    private async Task ConnectSimulatedAsync(CancellationToken ct)
+    {
+        var simDevice = new SimulatedNordDevice();
+        var simClient = new NordClient(simDevice);
+        try
+        {
+            await simClient.ConnectAsync(ct);
+            device = simDevice;
+            client = simClient;
+            IsSimulated = true;
+            LastError = null;
+            SetState(ConnectionState.Connected);
+        }
+        catch (NordException ex)
+        {
+            LastError = ex.Message;
+            simClient.Dispose();
+            simDevice.Dispose();
             SetState(ConnectionState.Failed);
         }
     }
@@ -54,7 +85,7 @@ public sealed class DeviceService : IDisposable
 
     public void Disconnect()
     {
-        if (device is not null) device.Disconnected -= OnDeviceDisconnected;
+        if (device is not null && !IsSimulated) device.Disconnected -= OnDeviceDisconnected;
 
         // Send session-close handshake before releasing USB. Best-effort: cap at 1 s.
         if (client is not null)
@@ -65,6 +96,7 @@ public sealed class DeviceService : IDisposable
         device?.Dispose();
         client = null;
         device = null;
+        IsSimulated = false;
         SetState(ConnectionState.Disconnected);
     }
 

@@ -5,4 +5,8 @@
     <PackageReference Include="System.IO.Hashing" Version="10.0.8" />
   </ItemGroup>
 
+  <ItemGroup>
+    <EmbeddedResource Include="Simulation\snapshot.json" />
+  </ItemGroup>
+
 </Project>
